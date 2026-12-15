@@ -5,6 +5,6 @@ User-agent: *
 Disallow: /images/
 
 User-agent: *
-Disallow: /portfolio/
+Disallow: /files/
 
 Sitemap: https://www.nathanieljtaylor.au/sitemap.xml
