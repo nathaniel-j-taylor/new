@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+User-agent: *
+Disallow: /images/
+
+User-agent: *
+Disallow: /portfolio/
+
+Sitemap: https://www.nathanieljtaylor.au/sitemap.xml
